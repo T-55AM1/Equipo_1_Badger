@@ -1,6 +1,6 @@
 # Control de torque por corriente – 3er parcial
 
-**Equipo:1** _(Manuel Emiliano Osorio Muñoz)_  
+**Equipo:1** _(Manuel Emiliano Osorio Muñoz _ Abraham Marentes Ramírez)_  
 **Materia / Grupo:** _(7E)_  
 **Fecha:** _(11/12/2026)_
 
